@@ -6,7 +6,7 @@ Upload a tender pack containing PDF (including scanned PDFs), XLSX, PNG/JPG, or 
 
 ## 🚀 Live Demo
 
-**Deployed Application:** [Add Your Deployed Website Link Here]
+**Deployed Application:** [https://tenderai-vudkmjgkj3kwdhh25hzkjy.streamlit.app/]
 
 ## ✨ Key Features
 
