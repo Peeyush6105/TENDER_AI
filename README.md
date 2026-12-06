@@ -1,3 +1,6 @@
+Please note that response times may vary due to the free Groq API tier and the AI model's processing capabilities.
+
+
 # TenderAI – Intelligent Tender Analysis System
 
 TenderAI is an AI-powered tender analysis application that extracts pump specifications, bidding conditions, technical requirements, and important clauses from tender documents.
