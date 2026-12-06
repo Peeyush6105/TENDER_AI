@@ -1,0 +1,18 @@
+# secrets
+.env
+.streamlit/secrets.toml
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# confidential sample tender pack and outputs (do not publish)
+sample_pack/
+*.pdf
+*.xlsx
+*.png
+*.jpg
+*.jpeg
+tender_analysis.*
